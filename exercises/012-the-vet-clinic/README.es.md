@@ -8,7 +8,7 @@ Esto es lo que te cuenta la dirección de una clínica veterinaria:
 >
 > De cada mascota necesito su **nombre**, su **especie** y todas sus visitas.
 >
-> De cada visita apunto la **fecha**, el **motivo** y el **coste**.
+> De cada visita apunto la **fecha**, el **motivo** y el **costo**.
 >
 > Cuando un dueño llama, siempre me pregunta lo mismo: ¿cuánto he gastado en total, con todas mis mascotas?"
 
@@ -28,7 +28,7 @@ Los sustantivos que tienen datos propios suelen ser clases: **dueño**, **mascot
 
 3. Cada mascota guarda sus visitas en una lista llamada `visits`, vacía al principio. Cada dueño guarda sus mascotas en una lista llamada `pets`, también vacía al principio.
 
-4. `total_spent()` retorna el coste de todas las visitas de todas las mascotas del dueño.
+4. `total_spent()` retorna el costo de todas las visitas de todas las mascotas del dueño.
 
 ## 📎 Ejemplo:
 
