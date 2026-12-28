@@ -1,24 +1,28 @@
-# `000` Bienvenido a Master Python: Clases y POO
+# `000` Te damos la bienvenida a Master Python: Clases y modelado de datos
 
 ¡Nos entusiasma mucho tenerte aquí! 🎉
 
-En este LearnPack vas a diseñar tus propias clases. Cada ejercicio presenta un concepto de programación orientada a objetos con un ejemplo y luego te pide aplicarlo. El último ejercicio combina todo en un pequeño carrito de compras.
+En este LearnPack vas a escribir clases que representan cosas reales, como una mascota, un pedido o una clínica veterinaria.
 
 ## ¿Qué vas a practicar?
 
-- **Ejercicios:** `001-017`
-- **Enfoque:** clases e instancias, `__init__`, `__str__`, `__repr__`, `__eq__`, atributos de clase, herencia y `super()`, polimorfismo, `@staticmethod`, `@classmethod`, `@property`, composición, clases abstractas, `@dataclass`, generadores e iteradores
-- **Dificultad:** intermedio
+| Ejercicios | Qué practicas |
+| ---------- | ------------- |
+| `001-005` | Clases: atributos, métodos, composición y herencia |
+| `006-008` | Dataclasses, y una lista de objetos dentro de otro objeto |
+| `009` | Combinar todo en un carrito de compras |
+| `010-011` | Type hints |
+| `012` | De una descripción a tus propias clases |
 
 ## Cómo trabajar cada ejercicio
 
 1. Lee las instrucciones.
-2. Escribe tu solución en `app.py`.
-3. Haz clic en **Run** para ver lo que imprime tu código.
+2. Haz clic en **Run** para ver qué hace el código inicial. Algunos programas tienen un error a propósito.
+3. Escribe tu solución en `app.py`.
 4. Haz clic en **Test** y repite hasta que pasen todos los tests.
 
-## ¿Dónde encaja este LearnPack?
+> **Ejercicios `007`, `010` y `011`:** el programa inicial ya imprime el resultado correcto. Los tests también comprueban tu dataclass o tus type hints.
 
-Este es el paso **6 de 6** de la ruta de práctica de Python. Si aún no has hecho [Master Python: Strings y colecciones](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.es.md), te recomendamos empezar por ahí. Este es el último LearnPack de la ruta de Python. 🏁
+Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Solo necesitas lo que ya aprendiste: funciones, listas, diccionarios, clases, dataclasses y type hints.
 
 Haz clic en **Next →** en la esquina superior derecha cuando quieras empezar.

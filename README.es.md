@@ -1,6 +1,6 @@
 <!-- hide -->
 
-# 🐍 Master Python: Clases y POO en 4Geeks Academy
+# 🐍 Master Python: Clases y modelado de datos en 4Geeks Academy
 
 > Por [@alesanchezr](https://twitter.com/alesanchezr) y [otros colaboradores](https://github.com/4GeeksAcademy/master-python-classes-exercises/graphs/contributors) de [4Geeks Academy](https://4geeks.com/)
 
@@ -8,9 +8,9 @@ _These instructions are also available in [English](https://github.com/4GeeksAca
 
 <!-- endhide -->
 
-### 17 ejercicios autocorregidos de Python
+### 12 ejercicios autocorregidos de Python
 
-Aprende a modelar problemas con objetos: crea clases con atributos y métodos, personaliza cómo se imprimen y comparan los objetos, reutiliza código con herencia, protege datos con propiedades, combina objetos con composición y construye tus propios iteradores.
+Convierte una descripción en clases, usa dataclasses en lugar de diccionarios sueltos y añade type hints a tu código.
 
 ## 🗺️ Ruta de práctica de Python
 
@@ -21,11 +21,11 @@ Este LearnPack forma parte de una serie. Te recomendamos completarlos en orden:
 | 1 | [Python para principiantes](https://github.com/4GeeksAcademy/python-beginner-programming-exercises/blob/master/README.es.md) | print, variables, input y operaciones básicas |
 | 2 | [Funciones en Python](https://github.com/4GeeksAcademy/python-functions-programming-exercises/blob/master/README.es.md) | definir y llamar funciones, parámetros y return |
 | 3 | [Listas y bucles en Python](https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises/blob/master/README.es.md) | listas, bucles for/while y patrones de iteración |
-| 4 | [Master Python: Funciones y números](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md) | funciones, operadores aritméticos, el módulo math, condicionales y bucles simples |
-| 5 | [Master Python: Strings y colecciones](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.es.md) | strings, listas, tuplas, diccionarios, sets, comprehensions y ordenamiento |
-| 6 | **Master Python: Clases y POO** (📍 estás aquí) | clases, métodos especiales, herencia, propiedades, composición, dataclasses e iteradores |
+| 4 | [Master Python: Funciones y refactorización](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md) | escribir funciones, ámbito, refactorización y módulos |
+| 5 | [Master Python: Colecciones y datos anidados](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.es.md) | listas, cuadrículas, tuplas, sets, diccionarios, comprehensions y datos anidados |
+| 6 | **Master Python: Clases y modelado de datos** (📍 estás aquí) | clases, composición, herencia, dataclasses y type hints |
 
-⬅️ **Anterior:** [Master Python: Strings y colecciones](https://github.com/4GeeksAcademy/master-python-collections-exercises)
+⬅️ **Anterior:** [Master Python: Colecciones y datos anidados](https://github.com/4GeeksAcademy/master-python-collections-exercises)
 
 🏁 Este es el último LearnPack de la ruta.
 
@@ -39,13 +39,13 @@ Abre en [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/master-python-cl
 
 ## Instalación local
 
-1. Asegúrate de tener instalados [Node.js](https://nodejs.org) 18+ y [Python](https://www.python.org) 3.10+.
+1. Asegúrate de tener instalados [Node.js](https://nodejs.org) 18+ y [Python](https://www.python.org) 3.15+.
 
 2. Instala LearnPack, el plugin de Python y las herramientas de testing:
 
 ```bash
 npm i @learnpack/learnpack -g && learnpack plugins:install @learnpack/python
-pip3 install pytest==6.2.5 pytest-testdox mock
+pip3 install pytest==9.2.0 pytest-testdox==3.1.0 mock
 ```
 
 3. Clona este repositorio e inicia los ejercicios:
@@ -60,9 +60,17 @@ learnpack start
 
 ## ¿Qué vas a practicar?
 
-- **Ejercicios:** `001-017`
-- **Enfoque:** clases e instancias, `__init__`, `__str__`, `__repr__`, `__eq__`, atributos de clase, herencia y `super()`, polimorfismo, `@staticmethod`, `@classmethod`, `@property`, composición, clases abstractas, `@dataclass`, generadores e iteradores
-- **Dificultad:** intermedio
+| Ejercicios | Qué practicas |
+| ---------- | ------------- |
+| `001-005` | Clases: atributos, métodos, composición y herencia |
+| `006-008` | Dataclasses, y una lista de objetos dentro de otro objeto |
+| `009` | Combinar todo en un carrito de compras |
+| `010-011` | Type hints |
+| `012` | De una descripción a tus propias clases |
+
+- **Dificultad:** principiante
+- **Duración:** unas 5 horas y media
+- **Antes de empezar:** necesitas funciones, listas y diccionarios, y un primer contacto con las clases.
 
 ## ¿Cómo están organizados los ejercicios?
 
@@ -76,4 +84,4 @@ Haz clic en **Run** para ejecutar tu `app.py` y en **Test** para evaluarlo.
 
 ## Colaboradores
 
-Estos ejercicios formaban parte originalmente de [Master Python](https://github.com/4GeeksAcademy/master-python-programming-exercises). Gracias a [Alejandro Sánchez (alesanchezr)](https://github.com/alesanchezr), [Paolo (plucodev)](https://github.com/plucodev), [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo) y [todos los colaboradores](https://github.com/4GeeksAcademy/master-python-classes-exercises/graphs/contributors). ¿Encontraste un error? [Abre un issue](https://github.com/4GeeksAcademy/master-python-classes-exercises/issues/new).
+Algunos de estos ejercicios formaban parte originalmente de [Master Python](https://github.com/4GeeksAcademy/master-python-programming-exercises). Gracias a [Alejandro Sánchez (alesanchezr)](https://github.com/alesanchezr), [Paolo (plucodev)](https://github.com/plucodev), [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo) y [todos los colaboradores](https://github.com/4GeeksAcademy/master-python-classes-exercises/graphs/contributors). ¿Encontraste un error? [Abre un issue](https://github.com/4GeeksAcademy/master-python-classes-exercises/issues/new).

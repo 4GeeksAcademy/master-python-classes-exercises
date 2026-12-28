@@ -1,24 +1,28 @@
-# `000` Welcome to Master Python: Classes and OOP
+# `000` Welcome to Master Python: Classes and Data Modeling
 
 We are very excited to have you here! 🎉
 
-In this LearnPack you will design your own classes. Each exercise introduces one object-oriented concept with an example and then asks you to apply it. The last exercise combines everything in a small shopping cart.
+In this LearnPack you will write classes that represent real things, such as a pet, an order or a vet clinic.
 
 ## What will you practice?
 
-- **Exercises:** `001-017`
-- **Focus:** classes and instances, `__init__`, `__str__`, `__repr__`, `__eq__`, class attributes, inheritance and `super()`, polymorphism, `@staticmethod`, `@classmethod`, `@property`, composition, abstract classes, `@dataclass`, generators and iterators
-- **Difficulty:** intermediate
+| Exercises | What you practice |
+| --------- | ----------------- |
+| `001-005` | Classes: attributes, methods, composition and inheritance |
+| `006-008` | Dataclasses, and a list of objects inside another object |
+| `009` | Combine everything in a shopping cart |
+| `010-011` | Type hints |
+| `012` | From a description to your own classes |
 
 ## How to work on each exercise
 
 1. Read the instructions.
-2. Write your solution in `app.py`.
-3. Click **Run** to see what your code prints.
+2. Click **Run** to see what the starter code does. Some programs have an error on purpose.
+3. Write your solution in `app.py`.
 4. Click **Test** and iterate until every test passes.
 
-## Where does this fit?
+> **Exercises `007`, `010` and `011`:** the starter program already prints the right result. The tests also check your dataclass or your type hints.
 
-This is step **6 of 6** in the Python practice path. If you haven't done [Master Python: Strings and Collections](https://github.com/4GeeksAcademy/master-python-collections-exercises) yet, we recommend starting there. This is the last LearnPack of the Python path. 🏁
+Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. You only need what you have already learned: functions, lists, dictionaries, classes, dataclasses and type hints.
 
 Click **Next →** in the top right corner when you are ready.

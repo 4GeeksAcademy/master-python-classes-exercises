@@ -3,11 +3,15 @@
 For each folder in exercises/ (except the welcome step) this script checks that:
   1. README.md and README.es.md exist.
   2. app.py, solution.hide.py and test.py exist.
-  3. The tests PASS when app.py is replaced by solution.hide.py (positive case).
-  4. The tests FAIL with the untouched starter app.py (negative case).
+  3. The tests PASS when the starter files are replaced by the solution (positive case).
+  4. The tests FAIL with the untouched starter files (negative case).
+
+Solution files:
+  solution.hide.py          replaces app.py
+  <name>.solution.hide.py   replaces <name>.py (exercises with several files)
 
 Usage:
-    pip install pytest==6.2.5 pytest-testdox mock
+    pip install pytest==9.2.0 pytest-testdox==3.1.0 mock
     python scripts/validate_exercises.py [exercise-folder-name ...]
 """
 import os
@@ -18,7 +22,16 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXERCISES = os.path.join(ROOT, "exercises")
+SUFFIX = "solution.hide.py"
 REQUIRED = ["README.md", "README.es.md", "app.py", "solution.hide.py", "test.py"]
+
+
+def apply_solution(target):
+    """Copy every solution file over the starter file it belongs to."""
+    for name in os.listdir(target):
+        if name.endswith(SUFFIX):
+            starter = name[: -len(SUFFIX)] + "py" if name != SUFFIX else "app.py"
+            shutil.copy(os.path.join(target, name), os.path.join(target, starter))
 
 
 def run_tests(folder, use_solution):
@@ -26,7 +39,7 @@ def run_tests(folder, use_solution):
         target = os.path.join(tmp, "exercise")
         shutil.copytree(folder, target)
         if use_solution:
-            shutil.copy(os.path.join(target, "solution.hide.py"), os.path.join(target, "app.py"))
+            apply_solution(target)
         result = subprocess.run(
             [sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "test.py"],
             cwd=target,
@@ -41,6 +54,10 @@ def run_tests(folder, use_solution):
 def main(selected):
     problems = []
     names = sorted(n for n in os.listdir(EXERCISES) if os.path.isdir(os.path.join(EXERCISES, n)))
+    unknown = [n for n in selected if n not in names]
+    if unknown:
+        print(f"Unknown exercise(s): {', '.join(unknown)}")
+        return 1
     for name in names:
         if selected and name not in selected:
             continue

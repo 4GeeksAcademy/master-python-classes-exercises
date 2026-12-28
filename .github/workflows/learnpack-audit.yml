@@ -23,7 +23,7 @@ jobs:
     - uses: actions/checkout@v4
     - uses: actions/setup-python@v5
       with:
-        python-version: "3.10"
-    - run: pip install pytest==6.2.5 pytest-testdox mock
+        python-version: "3.15"
+    - run: pip install pytest==9.2.0 pytest-testdox==3.1.0 mock
     - name: Solutions pass and starters fail
       run: python scripts/validate_exercises.py
